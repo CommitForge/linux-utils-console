@@ -1,0 +1,28 @@
+# Check out LinuxUtils and linux-utils-console as sibling repositories.
+# Default lookup is relative to the app working directory, never a disk scan.
+# Optional: set a stable base directory or one explicit LinuxUtils checkout root.
+# dashboard.scripts.base-dir=/path/to/linux-utils-console
+# dashboard.scripts.linux-utils-root=../linux-utils
+# Each exact override below is optional; a bad override fails closed.
+# Entrypoints are independent. Configure only the scripts installed on this host.
+# Keep this machine's actual paths and any private settings outside Git.
+# dashboard.scripts.ai-installer=/path/to/linux-utils/scripts/ai/local-agent/install-agent.sh
+# dashboard.scripts.ai-operations=/path/to/linux-utils/scripts/ai/local-agent/agent-operations.py
+# dashboard.scripts.ai-monitor=/path/to/linux-utils/scripts/ai/local-agent/agent-monitor.py
+# dashboard.scripts.ai-restrict=/path/to/linux-utils/scripts/ai/local-agent/restrict-agent.sh
+# dashboard.scripts.ai-manager=/path/to/linux-utils/scripts/ai/local-agent/manage-agent.sh
+dashboard.adapters.ai-explicit-approval=false
+# dashboard.scripts.file-compare=/path/to/linux-utils/scripts/system/filesystem/files_compare_meaningful_diff/files_compare_meaningful_diff.sh
+# dashboard.scripts.file-round=/path/to/linux-utils/scripts/system/filesystem/files_cat_by_round/files_cat_by_round.sh
+# dashboard.scripts.photo-discovery=/path/to/linux-utils/scripts/organize/multimedia/discover_unsynced_photos/discover_unsynced_photos.py
+# dashboard.scripts.security-ips=/path/to/linux-utils/scripts/server/security/security_ips_collect_suspicious/security_ips_collect_suspicious.sh
+# dashboard.scripts.firmware=/path/to/linux-utils/scripts/server/hardware/hardware_amdgpu_firmware_update/hardware_amdgpu_firmware_update.sh
+# dashboard.scripts.cpu-core=/path/to/linux-utils/scripts/server/hardware/hardware_cpu_find_best_core/hardware_cpu_find_best_core.sh
+# dashboard.scripts.photo-organizer=/path/to/linux-utils/scripts/organize/multimedia/organize_photos_by_date/organize_photos_by_date.sh
+# dashboard.scripts.ramdisk=/path/to/linux-utils/scripts/system/memory/memory_ramdisk_mount/memory_ramdisk_mount.sh
+# dashboard.scripts.webui-manager=/path/to/linux-utils/scripts/ai/local-agent/webui-api.py
+# dashboard.webui.compose-file=/path/to/linux-utils/scripts/ai/webui/compose.yml
+dashboard.webui.service=open-webui
+dashboard.webui.container=open-webui
+# Only these filesystem scopes may be supplied as action parameters.
+dashboard.operations.allowed-roots[0]=/path/to/work-files

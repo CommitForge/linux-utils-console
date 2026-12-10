@@ -1,0 +1,43 @@
+server:
+  port: ${DASHBOARD_PORT:8080}
+  address: ${DASHBOARD_BIND_ADDRESS:127.0.0.1}
+  error:
+    include-message: never
+    include-stacktrace: never
+  servlet:
+    session:
+      timeout: 30m
+      cookie:
+        http-only: true
+        secure: ${DASHBOARD_HTTPS:false}
+        same-site: lax
+spring:
+  jackson:
+    default-property-inclusion: non_null
+  threads:
+    virtual:
+      enabled: true
+dashboard:
+  user: ${DASHBOARD_USER:}
+  password: ${DASHBOARD_PASSWORD:}
+  password-hash: ${DASHBOARD_PASSWORD_HASH:}
+  viewer:
+    user: ${DASHBOARD_VIEWER_USER:}
+    password: ${DASHBOARD_VIEWER_PASSWORD:}
+    password-hash: ${DASHBOARD_VIEWER_PASSWORD_HASH:}
+  operator:
+    user: ${DASHBOARD_OPERATOR_USER:}
+    password: ${DASHBOARD_OPERATOR_PASSWORD:}
+    password-hash: ${DASHBOARD_OPERATOR_PASSWORD_HASH:}
+  telemetry:
+    poll-ms: ${DASHBOARD_TELEMETRY_POLL_MS:5000}
+  plugins:
+    allowlist: ${DASHBOARD_PLUGIN_ALLOWLIST:}
+  config:
+    file: ${DASHBOARD_CONFIG_FILE:./data/config-revisions.tsv}
+    max-revisions: ${DASHBOARD_MAX_REVISIONS:500}
+
+logging:
+  level:
+    root: INFO
+    org.springframework: INFO

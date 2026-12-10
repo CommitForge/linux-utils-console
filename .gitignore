@@ -1,0 +1,47 @@
+# Generated builds, private runtime state and local configuration
+**/target/
+**/node_modules/
+**/dist/
+.codex
+.cline
+.env
+.env.*
+!.env.example
+.local/
+.runtime/
+*.log
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+
+**/__pycache__/
+*.py[cod]
+
+# Machine-local script paths and Spring overrides
+application-local.properties
+scripts-local.properties
+
+# Local editor/agent state, credentials and publication artifacts
+.vscode/
+.idea/
+.ssh/
+.aws/
+.kube/
+*.code-workspace
+**/test-results/
+**/playwright-report/
+*.dump
+*.backup
+*.jar
+*.war
+*.zip
+*.tar.gz
+runtime.json
+/data/
+/application-*.properties
+/application-*.yml
+/application-*.yaml
+.DS_Store
+Thumbs.db
