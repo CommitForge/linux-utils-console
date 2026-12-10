@@ -31,6 +31,14 @@ creation supports explicit read-only/write and direct/RAM plans; finish-and-sync
 requires the matching source project. Privileged or unsupported interfaces stay
 visibly unavailable.
 
+## Download version 0.1
+
+The [v0.1 release](https://github.com/CommitForge/linux-utils-console/releases/tag/v0.1)
+provides a prebuilt executable JAR and a Linux package with the local launcher,
+licenses and installation instructions. Java 21+ and Python 3 are required;
+Node/npm/Maven are only needed when building source. See [binary installation](docs/BINARY-INSTALL.md).
+This is an experimental development release, with no production-server assurance.
+
 ## Build
 
 A JDK 21+, Node.js 22.12+ (or a supported newer LTS), npm, Python 3 and Git are required.
@@ -47,7 +55,7 @@ cd ..
 ./mvnw package
 ```
 
-The executable is `dashboard-app/target/dashboard-app-0.1.0-SNAPSHOT.jar`.
+The executable is `dashboard-app/target/dashboard-app-0.1.0.jar`.
 Reviewed React assets are included in Maven packaging. Rebuild them after changing
 frontend source. Backend tests run during `package`; do not skip them for a release.
 
@@ -99,7 +107,7 @@ folder grants either there or with launcher options. Keep actual paths and
 credentials in that private location.
 
 ```sh
-python3 scripts/local-console.py install --jar dashboard-app/target/dashboard-app-0.1.0-SNAPSHOT.jar --linux-utils-root ../linux-utils
+python3 scripts/local-console.py install --jar dashboard-app/target/dashboard-app-0.1.0.jar --linux-utils-root ../linux-utils
 # Optional: add --properties /path/to/private.properties for reviewed settings.
 # Optional: add --allowed-root /path/to/work-files to permit file actions.
 python3 scripts/local-console.py credentials

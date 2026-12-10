@@ -43,7 +43,7 @@ python3 ../linux-utils/scripts/development/publication_check.py
 The Maven wrapper verifies its Maven download using the committed SHA-256.
 Keep `ui/package-lock.json`; the UI build copies its fresh assets into Spring's
 static resources. The executable is
-`dashboard-app/target/dashboard-app-0.1.0-SNAPSHOT.jar`.
+`dashboard-app/target/dashboard-app-0.1.0.jar`.
 Do not publish `node_modules`, Maven caches, build logs or local configuration.
 
 ## 3. Start the local dashboard
@@ -52,7 +52,7 @@ On Linux with a systemd user session, as your ordinary user, run:
 
 ```sh
 python3 scripts/local-console.py install \
-  --jar dashboard-app/target/dashboard-app-0.1.0-SNAPSHOT.jar \
+  --jar dashboard-app/target/dashboard-app-0.1.0.jar \
   --linux-utils-root ../linux-utils
 python3 scripts/local-console.py credentials
 python3 scripts/local-console.py status
